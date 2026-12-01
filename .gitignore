@@ -1,0 +1,14 @@
+# Swift build artifacts
+.build/
+.swiftpm/
+DerivedData/
+*.xcodeproj/
+xcuserdata/
+
+# Local environment / secrets
+.env
+!.env.sample
+
+# Logs and OS files
+*.log
+.DS_Store
